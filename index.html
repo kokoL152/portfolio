@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yue Liu — Applied AI Engineer</title>
+<meta name="description" content="Yue Liu — Applied AI Engineer. I design and ship AI systems that solve real production problems, from 0 to 1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-nav" id="site-nav">
+  <a href="#hero" class="nav-brand">Yue Liu</a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section id="hero" class="hero reveal">
+    <div class="hero-inner">
+      <p class="eyebrow mono">YUE LIU</p>
+      <h1 class="hero-title">Applied AI Engineer</h1>
+      <p class="hero-tag mono">Workflow Automation &middot; Multi-Agent Systems &middot; RAG Architecture</p>
+
+      <p class="hero-intro">
+        I build AI workflows that hold up in real production environments — not just demos.
+        Most recently, I designed and deployed an intent-driven multi-agent system that took
+        AI-assisted film production from a manual, week-long process to a near one-click pipeline.
+        I care about the gap between &ldquo;the model can do this&rdquo; and &ldquo;a team can rely on this every day.&rdquo;
+      </p>
+
+      <p class="hero-positioning">
+        I design and ship AI systems that solve real production problems — from 0 to 1.
+      </p>
+
+      <div class="contact-row">
+        <a href="mailto:yueliu152@gmail.com" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h18v14H3z" stroke-linejoin="round"/><path d="m3 6 9 7 9-7" stroke-linejoin="round"/></svg>
+          <span>yueliu152@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/kokoL152" class="contact-link" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2 2 0 0 1 4 0V17M11 10v7"/></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/kokoL152" class="contact-link" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-video-frame" id="hero-video-slot">
+      <!-- Intro video will be embedded here once provided (assets/intro.mp4). -->
+    </div>
+  </section>
+
+  <!-- ================= WORK ================= -->
+  <section id="work" class="work">
+
+    <!-- ---- Dimini signature case study ---- -->
+    <article class="dimini reveal">
+      <div class="dimini-header">
+        <p class="eyebrow mono">SIGNATURE PROJECT</p>
+        <h2>Dimini <span class="dash">—</span> Intent-Driven AI Director System</h2>
+        <p class="context-line">Mammoth Movie Production &middot; AI Product Engineer &amp; AI Solution Consultant &middot; Dec 2025 – Present</p>
+      </div>
+
+      <div class="dimini-block">
+        <p class="scene-label mono">01 — The Problem</p>
+        <p class="block-lede">Four concrete pain points in AI-assisted film production:</p>
+        <ul class="problem-list">
+          <li>Low character/subject consistency across generated shots</li>
+          <li>Unnatural, awkward cinematic and visual-language expression</li>
+          <li>Weak prompt adherence — text prompts had little real constraining power over generated video</li>
+          <li>A fragmented, manual script-to-video process too slow for real production throughput</li>
+        </ul>
+        <p class="block-note">Who: directors, producers, and production teams. Scope: the full pipeline from literary script to final video output (excluding editing) — now runs nearly one-click, AI-driven end to end.</p>
+      </div>
+
+      <div class="dimini-block">
+        <p class="scene-label mono">02 — My Role</p>
+        <p class="block-lede">Solo design and deployment of the entire workflow, built directly from pain points and usage habits reported by working directors and producers — not a lab exercise.</p>
+      </div>
+
+      <div class="dimini-block">
+        <p class="scene-label mono">03 — Design Decision: Strategic RAG</p>
+        <p class="block-note">Not keyword-based retrieval. I distilled real directors&rsquo; visual-language grammar and production SOPs into a structured local knowledge base (Markdown).</p>
+        <p class="block-note">At runtime, the system first parses the script&rsquo;s deep functional intent, then dynamically retrieves the matching audiovisual strategy and injects it as a <strong>hard constraint</strong> into a single chain-of-thought reasoning pass.</p>
+        <p class="block-note">Effect: removes the model&rsquo;s &ldquo;aesthetic hallucination&rdquo; and forces output to follow industrial-grade cinematic logic rather than generic LLM taste.</p>
+      </div>
+
+      <div class="dimini-block">
+        <p class="scene-label mono">04 — Multi-Agent Architecture</p>
+        <p class="block-lede">A unidirectional pipeline — no agent-to-agent negotiation.</p>
+
+        <div class="storyboard-strip">
+          <div class="agent-frame">
+            <p class="agent-num mono">AGENT 1</p>
+            <p class="agent-role">Visual Describer</p>
+            <p class="agent-nickname">&ldquo;the eyes&rdquo;</p>
+            <p class="agent-desc">Converts uploaded reference images into precise text visual descriptions, cached for reuse.</p>
+          </div>
+          <div class="agent-arrow" aria-hidden="true">&rarr;</div>
+          <div class="agent-frame">
+            <p class="agent-num mono">AGENT 2</p>
+            <p class="agent-role">Semantic Matcher</p>
+            <p class="agent-nickname">&ldquo;the script supervisor&rdquo;</p>
+            <p class="agent-desc">Reads the script, extracts core elements, and matches them to the existing visual asset library by intent.</p>
+          </div>
+          <div class="agent-arrow" aria-hidden="true">&rarr;</div>
+          <div class="agent-frame">
+            <p class="agent-num mono">AGENT 3</p>
+            <p class="agent-role">Core Director</p>
+            <p class="agent-nickname">&ldquo;the brain&rdquo;</p>
+            <p class="agent-desc">Digests the script plus Agent 1&rsquo;s descriptions; via chain-of-thought reasoning produces a structured, complete storyboard JSON.</p>
+          </div>
+          <div class="agent-arrow" aria-hidden="true">&rarr;</div>
+          <div class="agent-frame">
+            <p class="agent-num mono">AGENT 4</p>
+            <p class="agent-role">Shot Compiler</p>
+            <p class="agent-nickname">&ldquo;the translator&rdquo;</p>
+            <p class="agent-desc">Converts the storyboard JSON into pure text prompts conforming to the video-generation platform&rsquo;s (RunningHub) spec.</p>
+          </div>
+        </div>
+
+        <p class="block-note callout">These four agents never talk to each other directly — no negotiation, no inter-agent API calls. A backend Python routing layer hands each agent&rsquo;s output to the next via PostgreSQL cache or function parameters. That was a deliberate choice: determinism and reliability over emergent multi-agent chatter.</p>
+      </div>
+
+      <div class="dimini-block">
+        <p class="scene-label mono">05 — The Hard Problem: Compliance vs. Delivery</p>
+        <p class="block-note">The underlying model&rsquo;s legal restrictions blocked generating videos with faces directly, stalling delivery. I brought in a third-party API to unblock it — but that API required reference images to be publicly reachable over the internet.</p>
+        <p class="block-note">I knew how to fully lock down the S3 bucket with CloudFront and strict IAM policy for maximum security, but that would have broken the integration. I made a calculated, temporary trade-off: opened public access on one scoped S3 bucket to unblock the business first.</p>
+        <p class="block-note">The MVP runs today; the next step on the roadmap is introducing presigned URLs to fully re-tighten storage security without breaking the third-party integration.</p>
+      </div>
+
+      <div class="dimini-block">
+        <p class="scene-label mono">06 — Impact</p>
+        <div class="stats-row">
+          <div class="stat">
+            <p class="stat-number mono">Weeks &rarr; Hours</p>
+            <p class="stat-caption">Time to produce a finished episode, validated directly by the directors and production staff using the tool day to day.</p>
+          </div>
+          <div class="stat">
+            <p class="stat-number mono">3% &rarr; 50%<span class="stat-multiplier">(16&times;)</span></p>
+            <p class="stat-caption">First-pass generation quality, judged on character consistency, naturalness of visual-language expression, and fidelity to script intent — evaluated by the production team itself.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dimini-block">
+        <p class="scene-label mono">07 — Demo</p>
+        <div class="demo-video-frame" id="dimini-video-slot">
+          <video controls preload="none" poster="assets/dimini-poster.jpg">
+            <source src="assets/dimini-demo.mp4" type="video/mp4">
+          </video>
+          <p class="video-placeholder-note">Demo video coming soon.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---- Also built ---- -->
+    <div class="also-built reveal">
+      <p class="eyebrow mono">ALSO BUILT</p>
+
+      <div class="also-card">
+        <div class="also-card-head">
+          <h3>ShowRunner</h3>
+          <p class="also-meta">Mammoth Movie Production &middot; concurrent</p>
+        </div>
+        <p class="also-desc">Structured long-context workflow to process full movie scripts beyond standard LLM context limits, cutting pre-production iteration from weeks to hours.</p>
+        <div class="tag-row">
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">AWS S3</span>
+          <span class="tag">Docker</span>
+          <span class="tag">GitHub Actions CI/CD</span>
+          <span class="tag">EC2</span>
+        </div>
+      </div>
+
+      <div class="also-card">
+        <div class="also-card-head">
+          <h3>hiTalent</h3>
+          <p class="also-meta">Co-Founder &amp; Product &middot; Tokyo &middot; Sep 2024 – Apr 2025</p>
+        </div>
+        <p class="also-desc">Co-founded a hiring platform to fix startup hiring workflows; led product strategy, MVP definition, and user discovery.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="skills reveal">
+    <p class="eyebrow mono">SKILLS</p>
+    <div class="skills-grid">
+      <div class="skill-col">
+        <h3>Engineering</h3>
+        <ul><li>Python</li><li>C#</li><li>JavaScript</li><li>PostgreSQL</li><li>REST APIs</li></ul>
+      </div>
+      <div class="skill-col">
+        <h3>Cloud &amp; DevOps</h3>
+        <ul><li>AWS (EC2, S3, IAM)</li><li>Docker</li><li>GitHub Actions</li></ul>
+      </div>
+      <div class="skill-col">
+        <h3>AI Products &amp; Workflow</h3>
+        <ul><li>AI Workflow Design</li><li>Multi-Agent Systems</li><li>Workflow Automation</li><li>RAG Architecture</li><li>Human-AI Interaction</li><li>Prompt Iteration &amp; Evaluation</li></ul>
+      </div>
+      <div class="skill-col">
+        <h3>Languages</h3>
+        <ul><li>Chinese (Native)</li><li>English (Professional)</li><li>Japanese (Professional)</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BACKGROUND ================= -->
+  <section id="background" class="background reveal">
+    <p class="eyebrow mono">BACKGROUND</p>
+    <p class="background-text">
+      M.S. in Computer Science &amp; Engineering (HCI focus), Keio University, Tokyo — B.S. in Computer Science
+      &amp; Engineering, Osaka Prefecture University. My path has taken me from China to Japan, and I&rsquo;m now
+      exploring opportunities across Europe.
+    </p>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="contact reveal">
+    <p class="eyebrow mono">CONTACT</p>
+    <h2 class="contact-title">Let&rsquo;s talk.</h2>
+    <div class="contact-row">
+      <a href="mailto:yueliu152@gmail.com" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h18v14H3z" stroke-linejoin="round"/><path d="m3 6 9 7 9-7" stroke-linejoin="round"/></svg>
+        <span>yueliu152@gmail.com</span>
+      </a>
+      <a href="https://linkedin.com/in/kokoL152" class="contact-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2 2 0 0 1 4 0V17M11 10v7"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://github.com/kokoL152" class="contact-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Yue Liu</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
